@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: my-k8s-app
-        image: Vardhini-33/my-k8s-app:IMAGE_TAG  # your Docker Hub image
+        image: vardhinipaka7/my-k8s-app:v2  # your Docker Hub image
         imagePullPolicy: Always
         ports:
         - containerPort: 8080
